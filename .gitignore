@@ -1,0 +1,13 @@
+# Real per-device secrets — NEVER commit this. Only config.example.h
+# (with placeholder values) belongs in git.
+include/config.h
+
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor/OS cruft
+.vscode/
+.DS_Store
+*.swp
